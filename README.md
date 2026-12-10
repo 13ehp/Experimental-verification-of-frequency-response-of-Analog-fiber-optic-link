@@ -1,5 +1,6 @@
 # Experimental-verification-of-frequency-response-of-Analog-fiber-optic-link
 # Experiment: Fiber Analog Link (660nm & 950nm) and Frequency Response of Phototransistor Detector
+name = Thaarunya A(212223060286)
 
 ## Aim
 To study a 660nm & 950nm Fiber Analog Link and to analyze the frequency response of the phototransistor detector. The experiment investigates the relationship between the input signal and the received signal.
