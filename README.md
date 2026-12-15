@@ -1,4 +1,4 @@
-# Experimental-verification-of-frequency-response-ofDigital-fiber-optic-link
+# Experimental-verification-of-frequency-response-of-Digital-fiber-optic-link
 name = Thaarunya A(212223060286)
 
 ## Aim
