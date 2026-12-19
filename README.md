@@ -1,8 +1,8 @@
-# Experimental-verification-of-frequency-response-of-Digital-fiber-optic-link
-name = Thaarunya A(212223060286)
+# Experimental-verification-of-frequency-response-of-Analog-fiber-optic-link
+# Experiment: Fiber Analog Link (660nm & 950nm) and Frequency Response of Phototransistor Detector
 
 ## Aim
-To study a 660nm & 950nm Fiber digital Link and to analyze the frequency response of the phototransistor detector. The experiment investigates the relationship between the input signal and the received signal.
+To study a 660nm & 950nm Fiber Analog Link and to analyze the frequency response of the phototransistor detector. The experiment investigates the relationship between the input signal and the received signal.
 
 ---
 
@@ -61,14 +61,18 @@ Fiber optic links can transmit both digital and analog signals. A fiber optic li
 ---
 
 ## Tabulation
-<img width="940" height="1674" alt="image" src="https://github.com/user-attachments/assets/961ebec0-1a60-49e9-a8bc-5e421da906d6" />
+
+<img width="948" height="1280" alt="WhatsApp Image 2026-06-01 at 13 38 30" src="https://github.com/user-attachments/assets/59c0ad84-3d1c-4f05-ac7a-2ef8ae51a81d" />
+
+
 
 ---
 
 ## Model Graph
-- Plot **Gain (dB)** vs. **Frequency (Hz)**.  
-- Identify the **3 dB down point** to determine bandwidth.  
-<img width="762" height="773" alt="image" src="https://github.com/user-attachments/assets/3a64f299-48bb-4f0a-85c1-152943a9af5f" />
+
+<img width="1280" height="1001" alt="image" src="https://github.com/user-attachments/assets/71a6655f-b321-4602-a28c-0ecd54e2460d" />
+
+ 
 
 ---
 
